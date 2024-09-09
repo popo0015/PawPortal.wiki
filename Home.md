@@ -14,6 +14,6 @@ This repository contains both the source code and detailed documentation of the 
 - **[Requirements](https://github.com/popo0015/PawPortal/wiki/01-Requirements)**: A comprehensive list of business, user, and system requirements.
 - **[Personas & Scenarios](https://github.com/popo0015/PawPortal/wiki/02-Personas-&-Scenarios)**: Detailed personas and real-world scenarios that informed the design process.
 
-## Technologies Used
+## 3️⃣ Technologies Used
 * **SvelteKit**: For building the user interface.
 * **Tailwind CSS**: For styling.
