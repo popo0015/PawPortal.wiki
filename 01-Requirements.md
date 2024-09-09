@@ -1,4 +1,4 @@
-## Requirements Table
+## 1️⃣ Requirements Table
 
 As a theory base, I have structured the requirements based on 3 criteria: business, user and system requirements. All of those 3 types are a part of the requirements pyramid which illustrates the hierarchy of requirements in a project, starting from the most high-level to the most detailed. At the top are the business requirements, which define the goals of the system from a business perspective, focusing on value and outcomes (in our case - reducing administrative overhead for our vet). Below them are the user requirements, which showcase what end-users (pet owners) need the system to do (for instance - book appointments online). At the base are the system requirements, which are the most detailed and technical, dictating how the system should function. These can be further divided into functional requirements (specific features like authentication) and non-functional requirements (qualities like performance and security).
 
@@ -26,18 +26,18 @@ Below is a detailed list of the requirements for the PawPortal app, categorized 
 | S-010 | The system response time should not exceed 600ms for any request. | Non-Functional System Requirement | 🟧 Should have |
 | S-011 | The system shall support scalability to handle an increasing number of users and data volume. | Non-Functional System Requirement | 🟨 Could have |
 
-### Priority Legend:
+### ➡️ Priority Legend:
 - 🟥 **Must have**: Essential features that the project cannot go live without.
 - 🟧 **Should have**: Important features but not mandatory for initial launch.
 - 🟨 **Could have**: Nice-to-have features, added if time allows.
 
 ---
 
-## Use Case Diagram (UCD)
+## 2️⃣ Use Case Diagram (UCD)
 
 A **Use Case Diagram (UCD)** is a visual representation that outlines how different users (actors) interact with the system. It identifies the main functions (use cases) the system should support and how these are related to the users and the system boundaries. UCDs are commonly used to ensure that all functional requirements of the system are captured.
 
-### Main Attributes of a UCD:
+### ➡️ Main Attributes of a UCD:
 
 1. **System Boundary**:
    - The system boundary defines the scope of the system, indicating what is included and excluded. It visually separates the system from external entities and other systems that interact with it. It includes the name of the system on the top.
@@ -60,5 +60,5 @@ A **Use Case Diagram (UCD)** is a visual representation that outlines how differ
      - **Extend** - A use case extends another use case, meaning it adds additional behavior to a base use case under certain conditions. This is often optional or conditional behavior.
      - **Generalization** represents an inheritance relationship between actors or use cases, where one actor or use case is a specialized version of another.
 
-### UCD for PawPortal
+### ➡️ UCD for PawPortal
 ![VET CASE ucd](https://github.com/user-attachments/assets/5029f38e-28cc-4d4e-8dbb-d940d26d12de)
